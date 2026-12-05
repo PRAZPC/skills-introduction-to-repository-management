@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @PRAZPC
+/src/backend/database.py      @PRAZPC
+/src/backend/routers/auth.py  @PRAZPC
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/                  @PRAZPC
